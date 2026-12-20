@@ -128,7 +128,7 @@ export const portfolioData = {
       title: 'Aplikasi Kasir Restoran',
       description:
         'Aplikasi Kasir Penjualan Toko/Restoran .',
-      image: '/assets/portfolio/.png',
+      image: '/assets/portfolio/transaksi.png',
       tech: ['Mysql', 'Tailwind CSS', 'PHP','RestAPI'],
       demoUrl: 'https://example.com',
       repoUrl: 'https://github.com',
