@@ -11,6 +11,7 @@ export const personalInfo = {
   bio: 'Web Dev yang berfokus pada pengembangan antarmuka modern, interaktif, dan berorientasi pada pengalaman pengguna. Antusias mengeksplorasi teknologi web serta desain visual.',
   cvUrl: '/assets/portfolio/CV.pdf',
   heroLayers: {
+    heroMain: '/assets/hero/hero-main.jpg',
     skyMountain: '/assets/hero/mountain-bg.png',
     subjectCutout: '/assets/hero/subject-cutout.png',
     foliageLeft: '/assets/hero/foliage-left.png',
